@@ -79,9 +79,14 @@ AI エージェントの能力は、急速に向上している。
 
 ### Muse
 
-<!-- TODO: Muse の具体的な機能と出典（公式の文書など）を、利用経験のある執筆者が加筆する。 -->
-本書の章立てでは、研究に使う AI の道具の例として **Muse** を挙げている。
-Muse の具体的な機能と使い方の説明は、出典を添えた加筆を待っている。
+**Muse** は、Meta が開発する AI のモデルの系列であり、汎用のモデルである Muse Spark や、研究向けの Muse Wonder などからなる[^meta2026math][^meta2026health]。
+Meta は 2026 年に、Muse を科学の研究に使った二つの試みを報告している。
+
+- **数学**: 数学者たちが、特別な研究用の仕組みを使わず、通常の対話の画面から Muse Spark を使って共同研究を行い、6 本の論文をまとめた。Meta によれば、そのうち 5 本は未解決の問題に答えを与えたもので、群論の予想に対する反例の発見では、Muse Spark が書いた探索のプログラムが使われた[^meta2026math]。各論文では、研究者が書いた部分と AI が下書きした部分を区別して示し、別の数学者のグループが内容を確認したとされる。一方で、同じ問題のいくつかは、ほぼ同時期に他のグループによっても独立に解かれていた。
+- **医学**: 医師である研究者たちが、Muse Spark と Muse Wonder を組み込んだコーディングエージェントを使い、匿名化された電子カルテのデータベースなどを対象に、約 4 週間で 10 本の後ろ向き研究の原稿を作成した[^meta2026health]。Meta は、これを「人間が主導する AI のシステム」と位置づけ、研究上の判断と結論の責任は専門家が負うとしている。公開された外部の査読では、交絡の調整の不足や、主張の誇張などの限界も指摘されている。
+
+これらの報告は、主に開発元である Meta 自身によるものであり、独立した検証は限られている。
+それでも、AI エージェントが研究の着想から原稿の作成までの各段階にかかわりうること、そして、その場合にも人間による確認と責任の所在の明示が欠かせないことを示す事例として参考になる。
 
 ### 道具を選ぶ観点
 
@@ -190,6 +195,10 @@ AI エージェントを使った研究では、何を AI に任せ、AI が何�
 [^jimenez2024]: Carlos E. Jimenez et al., "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?," in *Proceedings of the International Conference on Learning Representations (ICLR)* (2024), arXiv:2310.06770, https://arxiv.org/abs/2310.06770.
 
 [^metr2025]: Joel Becker et al., "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity," arXiv:2507.09089 (2025), https://arxiv.org/abs/2507.09089.
+
+[^meta2026math]: Meta, "Solving Open Research Problems Together: Mathematicians and Muse Spark Collaborate on Six Research Papers," Meta AI Research blog, October 2, 2026, https://research.meta.ai/blog/solving-open-research-problems-together.
+
+[^meta2026health]: Meta, "Accelerating Scientific Research in Health Data Science With Muse Models," Meta AI Research blog, October 14, 2026, https://research.meta.ai/blog/accelerating-scientific-research-in-health-data-science-with-muse-models.
 
 [^opencode]: opencode, "opencode: The AI Coding Agent Built for the Terminal," https://opencode.ai/.
 
