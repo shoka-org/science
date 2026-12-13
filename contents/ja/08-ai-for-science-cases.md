@@ -176,7 +176,7 @@ AI の成果を評価するには、次のような問いが重要である。
 
 [^yamada2025]: Yutaro Yamada et al., "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search," arXiv:2504.08066 (2025), https://arxiv.org/abs/2504.08066.
 
-[^szymanski2023]: Nathan J. Szymanski et al., "An Autonomous Laboratory for the Accelerated Synthesis of Novel Materials," *Nature* 624 (2023): 86–91, https://doi.org/10.1038/s41586-023-06734-w.
+[^szymanski2023]: Nathan J. Szymanski et al., "An Autonomous Laboratory for the Accelerated Synthesis of Inorganic Materials," *Nature* 624 (2023): 86–91, https://doi.org/10.1038/s41586-023-06734-w.
 
 [^leeman2024]: Josh Leeman et al., "Challenges in High-Throughput Inorganic Materials Prediction and Autonomous Synthesis," *PRX Energy* 3 (2024): 011002, https://doi.org/10.1103/PRXEnergy.3.011002.
 

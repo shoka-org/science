@@ -163,7 +163,7 @@ PubPeer は、出版された論文について、匿名でもコメントでき
 
 第19章では、こうした変化の中で、研究者という職業がどのように変わりうるかを考える。
 
-[^smith2006]: Richard Smith, "Peer Review: A Flawed Process at the Heart of Science and Journals," *Journal of the Royal Society of Medicine* 99, no. 4 (2006): 178–182, https://doi.org/10.1258/jrsm.99.4.178.
+[^smith2006]: Richard Smith, "Peer Review: A Flawed Process at the Heart of Science and Journals," *Journal of the Royal Society of Medicine* 99, no. 4 (2006): 178–182, https://doi.org/10.1177/014107680609900414.
 
 [^tennant2017]: Jonathan P. Tennant et al., "A Multi-Disciplinary Perspective on Emergent and Future Innovations in Peer Review," *F1000Research* 6 (2017): 1151, https://doi.org/10.12688/f1000research.12037.3.
 
